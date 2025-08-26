@@ -1,0 +1,4 @@
+[console_scripts]
+receiver = rotations_pkg.sub_angles:main
+sender = rotations_pkg.pub_angles:main
+

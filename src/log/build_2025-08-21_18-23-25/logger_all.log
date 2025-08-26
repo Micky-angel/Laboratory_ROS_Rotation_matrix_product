@@ -1,0 +1,162 @@
+[0.108s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.108s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7e9a08055660>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7e9a08054610>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7e9a08054610>>, mixin_verb=('build',))
+[0.277s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.278s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.278s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.278s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.278s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.278s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.278s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(pub_sub_ucb) by extensions ['ignore', 'ignore_ament_install']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(pub_sub_ucb) by extension 'ignore'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(pub_sub_ucb) by extension 'ignore_ament_install'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(pub_sub_ucb) by extensions ['colcon_pkg']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(pub_sub_ucb) by extension 'colcon_pkg'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(pub_sub_ucb) by extensions ['colcon_meta']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(pub_sub_ucb) by extension 'colcon_meta'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(pub_sub_ucb) by extensions ['ros']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(pub_sub_ucb) by extension 'ros'
+[0.294s] DEBUG:colcon.colcon_core.package_identification:Package 'pub_sub_ucb' with type 'ros.ament_python' and name 'pub_sub_ucb'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(rotations_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(rotations_pkg) by extension 'ignore'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(rotations_pkg) by extension 'ignore_ament_install'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(rotations_pkg) by extensions ['colcon_pkg']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(rotations_pkg) by extension 'colcon_pkg'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(rotations_pkg) by extensions ['colcon_meta']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(rotations_pkg) by extension 'colcon_meta'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(rotations_pkg) by extensions ['ros']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(rotations_pkg) by extension 'ros'
+[0.295s] DEBUG:colcon.colcon_core.package_identification:Package 'rotations_pkg' with type 'ros.ament_python' and name 'rotations_pkg'
+[0.295s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.295s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.295s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.295s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.295s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.329s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.329s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.332s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 271 installed packages in /opt/ros/humble
+[0.333s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'pub_sub_ucb' build argument 'cmake_args' from command line to 'None'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'pub_sub_ucb' build argument 'cmake_target' from command line to 'None'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'pub_sub_ucb' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'pub_sub_ucb' build argument 'cmake_clean_cache' from command line to 'False'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'pub_sub_ucb' build argument 'cmake_clean_first' from command line to 'False'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'pub_sub_ucb' build argument 'cmake_force_configure' from command line to 'False'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'pub_sub_ucb' build argument 'ament_cmake_args' from command line to 'None'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'pub_sub_ucb' build argument 'catkin_cmake_args' from command line to 'None'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'pub_sub_ucb' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.369s] DEBUG:colcon.colcon_core.verb:Building package 'pub_sub_ucb' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/pub_sub_ucb', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb', 'merge_install': False, 'path': '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/pub_sub_ucb', 'symlink_install': False, 'test_result_base': None}
+[0.369s] Level 5:colcon.colcon_core.verb:set package 'rotations_pkg' build argument 'cmake_args' from command line to 'None'
+[0.369s] Level 5:colcon.colcon_core.verb:set package 'rotations_pkg' build argument 'cmake_target' from command line to 'None'
+[0.369s] Level 5:colcon.colcon_core.verb:set package 'rotations_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.369s] Level 5:colcon.colcon_core.verb:set package 'rotations_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.369s] Level 5:colcon.colcon_core.verb:set package 'rotations_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.369s] Level 5:colcon.colcon_core.verb:set package 'rotations_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.369s] Level 5:colcon.colcon_core.verb:set package 'rotations_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.369s] Level 5:colcon.colcon_core.verb:set package 'rotations_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.369s] Level 5:colcon.colcon_core.verb:set package 'rotations_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.369s] DEBUG:colcon.colcon_core.verb:Building package 'rotations_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/rotations_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg', 'merge_install': False, 'path': '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/rotations_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.369s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.370s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.370s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/pub_sub_ucb' with build type 'ament_python'
+[0.371s] Level 1:colcon.colcon_core.shell:create_environment_hook('pub_sub_ucb', 'ament_prefix_path')
+[0.373s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.373s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/share/pub_sub_ucb/hook/ament_prefix_path.ps1'
+[0.373s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/share/pub_sub_ucb/hook/ament_prefix_path.dsv'
+[0.374s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/share/pub_sub_ucb/hook/ament_prefix_path.sh'
+[0.375s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.375s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.377s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/rotations_pkg' with build type 'ament_python'
+[0.377s] Level 1:colcon.colcon_core.shell:create_environment_hook('rotations_pkg', 'ament_prefix_path')
+[0.377s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/share/rotations_pkg/hook/ament_prefix_path.ps1'
+[0.378s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/share/rotations_pkg/hook/ament_prefix_path.dsv'
+[0.378s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/share/rotations_pkg/hook/ament_prefix_path.sh'
+[0.379s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.379s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.561s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/pub_sub_ucb'
+[0.561s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.561s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.754s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/rotations_pkg'
+[0.754s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.754s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.021s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/rotations_pkg': PYTHONPATH=/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/rotations_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/rotations_pkg build --build-base /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/rotations_pkg/build install --record /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/rotations_pkg/install.log --single-version-externally-managed install_data
+[1.025s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/pub_sub_ucb': PYTHONPATH=/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/pub_sub_ucb/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/pub_sub_ucb build --build-base /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/pub_sub_ucb/build install --record /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/pub_sub_ucb/install.log --single-version-externally-managed install_data
+[1.247s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/rotations_pkg' returned '0': PYTHONPATH=/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/rotations_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/rotations_pkg build --build-base /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/rotations_pkg/build install --record /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/rotations_pkg/install.log --single-version-externally-managed install_data
+[1.248s] Level 1:colcon.colcon_core.environment:checking '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg' for CMake module files
+[1.249s] Level 1:colcon.colcon_core.environment:checking '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg' for CMake config files
+[1.249s] Level 1:colcon.colcon_core.environment:checking '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/lib'
+[1.250s] Level 1:colcon.colcon_core.environment:checking '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/bin'
+[1.250s] Level 1:colcon.colcon_core.environment:checking '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/lib/pkgconfig/rotations_pkg.pc'
+[1.250s] Level 1:colcon.colcon_core.environment:checking '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/lib/python3.10/site-packages'
+[1.250s] Level 1:colcon.colcon_core.shell:create_environment_hook('rotations_pkg', 'pythonpath')
+[1.250s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/share/rotations_pkg/hook/pythonpath.ps1'
+[1.251s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/share/rotations_pkg/hook/pythonpath.dsv'
+[1.251s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/share/rotations_pkg/hook/pythonpath.sh'
+[1.252s] Level 1:colcon.colcon_core.environment:checking '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/bin'
+[1.252s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rotations_pkg)
+[1.252s] INFO:colcon.colcon_core.shell:Creating package script '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/share/rotations_pkg/package.ps1'
+[1.252s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/share/rotations_pkg/package.dsv'
+[1.253s] INFO:colcon.colcon_core.shell:Creating package script '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/share/rotations_pkg/package.sh'
+[1.253s] INFO:colcon.colcon_core.shell:Creating package script '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/share/rotations_pkg/package.bash'
+[1.254s] INFO:colcon.colcon_core.shell:Creating package script '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/share/rotations_pkg/package.zsh'
+[1.254s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/share/colcon-core/packages/rotations_pkg)
+[1.256s] Level 1:colcon.colcon_core.environment:checking '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb' for CMake module files
+[1.257s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/pub_sub_ucb' returned '0': PYTHONPATH=/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/pub_sub_ucb/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/pub_sub_ucb build --build-base /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/pub_sub_ucb/build install --record /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/pub_sub_ucb/install.log --single-version-externally-managed install_data
+[1.257s] Level 1:colcon.colcon_core.environment:checking '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb' for CMake config files
+[1.257s] Level 1:colcon.colcon_core.environment:checking '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/lib'
+[1.257s] Level 1:colcon.colcon_core.environment:checking '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/bin'
+[1.257s] Level 1:colcon.colcon_core.environment:checking '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/lib/pkgconfig/pub_sub_ucb.pc'
+[1.257s] Level 1:colcon.colcon_core.environment:checking '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/lib/python3.10/site-packages'
+[1.257s] Level 1:colcon.colcon_core.shell:create_environment_hook('pub_sub_ucb', 'pythonpath')
+[1.258s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/share/pub_sub_ucb/hook/pythonpath.ps1'
+[1.258s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/share/pub_sub_ucb/hook/pythonpath.dsv'
+[1.258s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/share/pub_sub_ucb/hook/pythonpath.sh'
+[1.258s] Level 1:colcon.colcon_core.environment:checking '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/bin'
+[1.258s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pub_sub_ucb)
+[1.259s] INFO:colcon.colcon_core.shell:Creating package script '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/share/pub_sub_ucb/package.ps1'
+[1.259s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/share/pub_sub_ucb/package.dsv'
+[1.259s] INFO:colcon.colcon_core.shell:Creating package script '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/share/pub_sub_ucb/package.sh'
+[1.260s] INFO:colcon.colcon_core.shell:Creating package script '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/share/pub_sub_ucb/package.bash'
+[1.260s] INFO:colcon.colcon_core.shell:Creating package script '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/share/pub_sub_ucb/package.zsh'
+[1.260s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/share/colcon-core/packages/pub_sub_ucb)
+[1.261s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.261s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.261s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.261s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.266s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.266s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.266s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.277s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.278s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/local_setup.ps1'
+[1.279s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/_local_setup_util_ps1.py'
+[1.279s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/setup.ps1'
+[1.281s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/local_setup.sh'
+[1.281s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/_local_setup_util_sh.py'
+[1.282s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/setup.sh'
+[1.282s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/local_setup.bash'
+[1.283s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/setup.bash'
+[1.283s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/local_setup.zsh'
+[1.284s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/setup.zsh'

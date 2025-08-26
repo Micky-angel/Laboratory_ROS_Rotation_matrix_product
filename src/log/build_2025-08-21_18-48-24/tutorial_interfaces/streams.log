@@ -1,0 +1,20 @@
+[0.013s] Invoking command in '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/tutorial_interfaces': CMAKE_PREFIX_PATH=/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg:/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb:/opt/ros/humble /usr/bin/cmake /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/tutorial_interfaces -DCMAKE_INSTALL_PREFIX=/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/tutorial_interfaces
+[0.159s] -- The C compiler identification is GNU 11.4.0
+[0.255s] -- The CXX compiler identification is GNU 11.4.0
+[0.266s] -- Detecting C compiler ABI info
+[0.346s] -- Detecting C compiler ABI info - done
+[0.350s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.351s] -- Detecting C compile features
+[0.352s] -- Detecting C compile features - done
+[0.355s] -- Detecting CXX compiler ABI info
+[0.439s] -- Detecting CXX compiler ABI info - done
+[0.445s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.445s] -- Detecting CXX compile features
+[0.445s] -- Detecting CXX compile features - done
+[0.445s] [31mCMake Error at CMakeLists.txt:9 (rosidl_generate_interfaces):
+[0.445s]   Unknown CMake command "rosidl_generate_interfaces".
+[0.445s] 
+[0.446s] [0m
+[0.446s] -- Configuring incomplete, errors occurred!
+[0.446s] See also "/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/tutorial_interfaces/CMakeFiles/CMakeOutput.log".
+[0.450s] Invoked command in '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/tutorial_interfaces' returned '1': CMAKE_PREFIX_PATH=/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg:/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb:/opt/ros/humble /usr/bin/cmake /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/tutorial_interfaces -DCMAKE_INSTALL_PREFIX=/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/tutorial_interfaces

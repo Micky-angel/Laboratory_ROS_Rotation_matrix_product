@@ -1,0 +1,25 @@
+[0.621s] Invoking command in '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/rotations_pkg': PYTHONPATH=/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/rotations_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/rotations_pkg build --build-base /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/rotations_pkg/build install --record /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/rotations_pkg/install.log --single-version-externally-managed install_data
+[0.782s] running egg_info
+[0.783s] writing ../build/rotations_pkg/rotations_pkg.egg-info/PKG-INFO
+[0.783s] writing dependency_links to ../build/rotations_pkg/rotations_pkg.egg-info/dependency_links.txt
+[0.783s] writing entry points to ../build/rotations_pkg/rotations_pkg.egg-info/entry_points.txt
+[0.783s] writing requirements to ../build/rotations_pkg/rotations_pkg.egg-info/requires.txt
+[0.783s] writing top-level names to ../build/rotations_pkg/rotations_pkg.egg-info/top_level.txt
+[0.785s] reading manifest file '../build/rotations_pkg/rotations_pkg.egg-info/SOURCES.txt'
+[0.785s] adding license file 'LICENSE'
+[0.786s] writing manifest file '../build/rotations_pkg/rotations_pkg.egg-info/SOURCES.txt'
+[0.786s] running build
+[0.787s] running build_py
+[0.787s] copying rotations_pkg/pub_angles.py -> /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/rotations_pkg/build/lib/rotations_pkg
+[0.787s] running install
+[0.787s] running install_lib
+[0.787s] copying /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/rotations_pkg/build/lib/rotations_pkg/pub_angles.py -> /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/lib/python3.10/site-packages/rotations_pkg
+[0.787s] byte-compiling /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/lib/python3.10/site-packages/rotations_pkg/pub_angles.py to pub_angles.cpython-310.pyc
+[0.788s] running install_data
+[0.788s] running install_egg_info
+[0.789s] removing '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/lib/python3.10/site-packages/rotations_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[0.789s] Copying ../build/rotations_pkg/rotations_pkg.egg-info to /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/lib/python3.10/site-packages/rotations_pkg-0.0.0-py3.10.egg-info
+[0.790s] running install_scripts
+[0.806s] Installing sender script to /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/lib/rotations_pkg
+[0.806s] writing list of installed files to '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/rotations_pkg/install.log'
+[0.829s] Invoked command in '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/rotations_pkg' returned '0': PYTHONPATH=/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/rotations_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/rotations_pkg build --build-base /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/rotations_pkg/build install --record /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/rotations_pkg/install.log --single-version-externally-managed install_data

@@ -1,0 +1,8 @@
+[0.010s] Invoking command in '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/tutorial_interfaces': CMAKE_PREFIX_PATH=/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg:/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb:/opt/ros/humble /usr/bin/cmake /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/tutorial_interfaces -DCMAKE_INSTALL_PREFIX=/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/tutorial_interfaces
+[0.022s] [31mCMake Error at CMakeLists.txt:9 (rosidl_generate_interfaces):
+[0.022s]   Unknown CMake command "rosidl_generate_interfaces".
+[0.022s] 
+[0.022s] [0m
+[0.022s] -- Configuring incomplete, errors occurred!
+[0.023s] See also "/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/tutorial_interfaces/CMakeFiles/CMakeOutput.log".
+[0.025s] Invoked command in '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/tutorial_interfaces' returned '1': CMAKE_PREFIX_PATH=/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/rotations_pkg:/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb:/opt/ros/humble /usr/bin/cmake /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/tutorial_interfaces -DCMAKE_INSTALL_PREFIX=/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/tutorial_interfaces

@@ -1,0 +1,24 @@
+[0.653s] Invoking command in '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/pub_sub_ucb': PYTHONPATH=/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/pub_sub_ucb/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/pub_sub_ucb build --build-base /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/pub_sub_ucb/build install --record /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/pub_sub_ucb/install.log --single-version-externally-managed install_data
+[0.819s] running egg_info
+[0.819s] writing ../build/pub_sub_ucb/pub_sub_ucb.egg-info/PKG-INFO
+[0.820s] writing dependency_links to ../build/pub_sub_ucb/pub_sub_ucb.egg-info/dependency_links.txt
+[0.820s] writing entry points to ../build/pub_sub_ucb/pub_sub_ucb.egg-info/entry_points.txt
+[0.820s] writing requirements to ../build/pub_sub_ucb/pub_sub_ucb.egg-info/requires.txt
+[0.820s] writing top-level names to ../build/pub_sub_ucb/pub_sub_ucb.egg-info/top_level.txt
+[0.820s] reading manifest file '../build/pub_sub_ucb/pub_sub_ucb.egg-info/SOURCES.txt'
+[0.821s] adding license file 'LICENSE'
+[0.821s] writing manifest file '../build/pub_sub_ucb/pub_sub_ucb.egg-info/SOURCES.txt'
+[0.821s] running build
+[0.821s] running build_py
+[0.822s] running install
+[0.822s] running install_lib
+[0.823s] running install_data
+[0.823s] running install_egg_info
+[0.824s] removing '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/lib/python3.10/site-packages/pub_sub_ucb-0.0.0-py3.10.egg-info' (and everything under it)
+[0.824s] Copying ../build/pub_sub_ucb/pub_sub_ucb.egg-info to /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/lib/python3.10/site-packages/pub_sub_ucb-0.0.0-py3.10.egg-info
+[0.825s] running install_scripts
+[0.843s] Installing mixto_case script to /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/lib/pub_sub_ucb
+[0.843s] Installing publicadorsito script to /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/lib/pub_sub_ucb
+[0.844s] Installing subscriptorcito script to /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/lib/pub_sub_ucb
+[0.844s] writing list of installed files to '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/pub_sub_ucb/install.log'
+[0.885s] Invoked command in '/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/pub_sub_ucb' returned '0': PYTHONPATH=/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/pub_sub_ucb/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/install/pub_sub_ucb/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/pub_sub_ucb build --build-base /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/pub_sub_ucb/build install --record /home/miguelsilva/Documents/8th_semester/robotics/folder_ws/src/build/pub_sub_ucb/install.log --single-version-externally-managed install_data

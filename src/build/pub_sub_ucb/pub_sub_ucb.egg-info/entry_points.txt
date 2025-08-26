@@ -1,0 +1,5 @@
+[console_scripts]
+mixto_case = pub_sub_ucb.mixto:main
+publicadorsito = pub_sub_ucb.pub:main
+subscriptorcito = pub_sub_ucb.sub:main
+
